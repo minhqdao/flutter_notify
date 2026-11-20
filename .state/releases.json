@@ -1,7 +1,23 @@
 {
-  "etag": "a97fad405b43c6a4faf7289c79382d69",
-  "last_modified": "2026-11-12T01:21:24.573319",
+  "etag": "933a77dd827a194a1f33f45b2f8a3cba",
+  "last_modified": "2026-11-20T02:05:21.183385",
   "releases": [
+    {
+      "hash": "ae9b586f34a8443573f82ef57c3bf914a908cbf7",
+      "channel": "stable",
+      "version": "3.50.1",
+      "release_date": "2026-11-20T00:24:27.186534Z",
+      "archive": "stable/linux/flutter_linux_3.50.1-stable.tar.xz",
+      "sha256": "4ad17fc8462fbcef2ba19ff4a78c0a16b7147fde1add8578e267ea62cdb92678"
+    },
+    {
+      "hash": "8f89a71e053b014bf8b7c19d19a4de35ea10ddbd",
+      "channel": "beta",
+      "version": "3.51.0-0.2.pre",
+      "release_date": "2026-11-19T23:38:36.044777Z",
+      "archive": "beta/linux/flutter_linux_3.51.0-0.2.pre-beta.tar.xz",
+      "sha256": "875128b1693fd3cb8ed7a75914085ec0126f4fa519fc2308855bd3cee0ed9208"
+    },
     {
       "hash": "d040ef5c5c4c8be0948207fadd35e87305920146",
       "channel": "beta",
