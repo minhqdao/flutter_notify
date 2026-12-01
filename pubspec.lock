@@ -157,10 +157,10 @@ packages:
     dependency: "direct main"
     description:
       name: deep_pick
-      sha256: c3afb4116b6d54d183ba1cf187489bc0143fac5a52c4b0e8a92853848806240d
+      sha256: "5138dc1a9f5f9f1996bf66aded162794d9e47a7a0d7566810d926021f89a5f7b"
       url: "https://pub.dev"
     source: hosted
-    version: "1.3.0"
+    version: "1.4.0"
   drift:
     dependency: "direct main"
     description:
