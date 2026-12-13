@@ -1,7 +1,31 @@
 {
-  "etag": "36a634f4bb438d42df3f6f94247fb75c",
-  "last_modified": "2026-12-03T00:02:25.760448",
+  "etag": "2a77f918b972caf65f4c82f789c5ff29",
+  "last_modified": "2026-12-12T07:27:05.957769",
   "releases": [
+    {
+      "hash": "4c0747575830a9ba9c3355977ccb53fabe6a6657",
+      "channel": "beta",
+      "version": "3.52.0-0.1.pre",
+      "release_date": "2026-12-12T01:12:35.747115Z",
+      "archive": "beta/linux/flutter_linux_3.52.0-0.1.pre-beta.tar.xz",
+      "sha256": "582130939da35eb0bfacc16f7d026799f2ba69c9e4927aaa9721200855e19e64"
+    },
+    {
+      "hash": "493b58a7f990b9f69491a0116208c713946ece77",
+      "channel": "stable",
+      "version": "3.50.3",
+      "release_date": "2026-12-10T23:52:27.277765Z",
+      "archive": "stable/linux/flutter_linux_3.50.3-stable.tar.xz",
+      "sha256": "2e33e549e2dc61593bad95296ca55da2bae072c2d84e9c010d80a982037364ce"
+    },
+    {
+      "hash": "7ba05ddf9b7af365a5d690bd7c42718d74a17a75",
+      "channel": "stable",
+      "version": "3.50.2",
+      "release_date": "2026-12-05T00:07:12.852735Z",
+      "archive": "stable/linux/flutter_linux_3.50.2-stable.tar.xz",
+      "sha256": "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462"
+    },
     {
       "hash": "45805c891c14ffae3c43197b92a43e589014a460",
       "channel": "beta",
